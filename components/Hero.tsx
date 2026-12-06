@@ -63,7 +63,7 @@ export default function Hero() {
                     <p
                         className="max-w-5xl text-sm md:text-md lg:text-lg px-8 md:px-32 lg:px-64"
                     >
-                        i am a self-taught software engineer with experience in full-stack development, specializing in building web applications, automations and mobile apps development.
+                        i am a self-taught software engineer with experience in full-stack development, specializing in building web applications, automations and mobile app development.
                     </p>
                 </div>
 
