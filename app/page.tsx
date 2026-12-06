@@ -7,7 +7,9 @@ export default function Home() {
     <>
       <Navbar />
       <Hero />
-      <main>
+      <main
+        className="flex flex-col items-center justify-center w-full bg-black/5 border-y border-gray/20"
+      >
         <About />
       </main>
     </>
