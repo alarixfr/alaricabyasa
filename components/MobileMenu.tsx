@@ -27,7 +27,7 @@ export default function MobileMenu({ onClose }: MobileMenuProps) {
         >
             <div
                 onClick={(e) => e.stopPropagation()}
-                className={`absolute inset-0 z-50 bg-white w-screen h-[30vh] rounded-b-2xl border-b-6 border-gray/10 backdrop-blur-xl backdrop-saturate-150 ${
+                className={`absolute inset-0 z-50 bg-black w-screen h-[30vh] rounded-b-2xl border-b-6 border-gray/10 backdrop-blur-xl backdrop-saturate-150 ${
                     isClosing
                         ? 'animate-out slide-out-to-top duration-300 ease-in-out'
                         : 'animate-in slide-in-from-top duration-300 ease-in-out'

@@ -26,7 +26,7 @@ export default function Hero() {
 
     return (
         <section
-            className="relative h-screen w-screen overflow-hidden"
+            className="relative h-screen w-screen overflow-hidden bg-black"
         >
             <ShapeGrid
                 dpr={1}
@@ -68,7 +68,7 @@ export default function Hero() {
                 </div>
 
                 <div
-                    className="self-center md:self-end lg:self-end max-w-5xl text-sm md:text-md lg:text-lg text-gray-600 text-center md:text-right lg:text-right px-8 md:px-32 lg:px-64"
+                    className="self-center md:self-end lg:self-end max-w-5xl text-sm md:text-md lg:text-lg text-gray-200 text-center md:text-right lg:text-right px-8 md:px-32 lg:px-64"
                 >
                     <p>
                         just a curious boy who fell down deep into the technology rabbit hole, and now i am here to share my journey and experiences with the world.
@@ -77,13 +77,13 @@ export default function Hero() {
             </div>
 
             <div
-                className="absolute inset-0 z-20 flex flex-row justify-between items-end text-gray-600 text-sm px-8 md:px-32 lg:px-64 pb-20"
+                className="absolute inset-0 z-20 flex flex-row justify-between items-end text-gray-400 text-sm px-8 md:px-32 lg:px-64 pb-20"
             >
                 <a
                     href="https://time.is/Jakarta"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-gray-400 transition-colors duration-200"
+                    className="hover:text-gray-600 transition-colors duration-200"
                 >
                     [{time}]
                 </a>
@@ -91,7 +91,7 @@ export default function Hero() {
                     href="/"
                     target="_self"
                     rel="noopener noreferrer"
-                    className="hover:text-gray-400 transition-colors duration-200"
+                    className="hover:text-gray-600 transition-colors duration-200"
                 >
                     alaricabyasa.com
                 </a>
