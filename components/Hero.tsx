@@ -83,7 +83,7 @@ export default function Hero() {
                     href="https://time.is/Jakarta"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="hover:text-gray-600 transition-colors duration-200"
+                    className="hover:text-gray-500 transition-colors duration-200"
                 >
                     [{time}]
                 </a>
@@ -91,7 +91,7 @@ export default function Hero() {
                     href="/"
                     target="_self"
                     rel="noopener noreferrer"
-                    className="hover:text-gray-600 transition-colors duration-200"
+                    className="hover:text-gray-500 transition-colors duration-200"
                 >
                     alaricabyasa.com
                 </a>
