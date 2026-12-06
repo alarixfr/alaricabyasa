@@ -55,23 +55,23 @@ export default function Hero() {
             <div className="absolute inset-0 z-10 flex flex-col justify-center items-start gap-64">
                 <div>
                     <h1
-                        className="text-4xl px-8 md:px-32 lg:px-64"
+                        className="text-2xl md:text-3xl lg:text-4xl px-8 md:px-32 lg:px-64"
                     >
                         Hey, i'm Alaric 👋
                     </h1>
 
                     <p
-                        className="max-w-5xl text-lg px-8 md:px-32 lg:px-64"
+                        className="max-w-5xl text-sm md:text-md lg:text-lg px-8 md:px-32 lg:px-64"
                     >
                         i am a self-taught software engineer with experience in full-stack development, specializing in building web applications, automations and mobile apps development.
                     </p>
                 </div>
 
                 <div
-                    className="self-end max-w-5xl text-lg text-gray-600 text-right px-8 md:px-32 lg:px-64"
+                    className="self-center md:self-end lg:self-end max-w-5xl text-sm md:text-md lg:text-lg text-gray-600 text-center md:text-right lg:text-right px-8 md:px-32 lg:px-64"
                 >
                     <p>
-                        just a curious boy who fell down to the technology rabbit hole, and now i am here to share my journey and experiences with the world.
+                        just a curious boy who fell down deep into the technology rabbit hole, and now i am here to share my journey and experiences with the world.
                     </p>
                 </div>
             </div>
