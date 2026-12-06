@@ -12,7 +12,7 @@ const navLinks = [
 export default function Navbar() {
     return (
         <header
-            className="fixed inset-x-0 top-0 z-50 grid grid-cols-2 items-center text-center w-full mx-auto px-4 md:px-32 lg:px-64 py-2 md:py-3 lg:py-4 bg-white/60 backdrop-blur-xl backdrop-saturate-150 border-white-20"
+            className="fixed inset-x-0 top-0 z-50 grid grid-cols-2 items-center text-center w-full mx-auto px-4 md:px-32 lg:px-64 py-2 md:py-3 lg:py-4 bg-white/60 backdrop-blur-xl backdrop-saturate-150 border-b-2 border-gray/10"
         >
             <Link
                 href="/"
