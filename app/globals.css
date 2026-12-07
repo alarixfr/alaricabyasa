@@ -132,4 +132,12 @@
   html {
     @apply font-sans;
   }
+  ::selection {
+    background-color: #7c3aed80;
+    color: #ffffff;
+  }
+  ::-moz-selection {
+    background-color: #7c3aed80;
+    color: #ffffff;
+  }
 }
