@@ -52,7 +52,7 @@ export default function Hero() {
                 intro
             />
 
-            <div className="absolute inset-0 z-10 flex flex-col justify-center items-start gap-64">
+            <div className="absolute inset-0 z-10 flex flex-col justify-center items-start gap-64 select-none">
                 <div>
                     <h1
                         className="text-2xl md:text-3xl lg:text-4xl px-8 md:px-32 lg:px-64"
@@ -68,7 +68,7 @@ export default function Hero() {
                 </div>
 
                 <div
-                    className="self-center md:self-end lg:self-end max-w-5xl text-sm md:text-md lg:text-lg text-gray-200 text-center md:text-right lg:text-right px-8 md:px-32 lg:px-64"
+                    className="self-center md:self-center lg:self-end max-w-3xl lg:max-w-5xl text-sm md:text-md lg:text-lg text-gray-200 text-center md:text-center lg:text-right px-8 md:px-32 lg:px-64"
                 >
                     <p>
                         just a curious boy who fell down deep into the technology rabbit hole, and now i am here to share my journey and experiences with the world.
@@ -77,7 +77,7 @@ export default function Hero() {
             </div>
 
             <div
-                className="absolute inset-0 z-20 flex flex-row justify-between items-end text-gray-400 text-sm px-8 md:px-32 lg:px-64 pb-20"
+                className="absolute inset-0 z-20 flex flex-row justify-between items-end text-gray-400 text-sm px-8 md:px-32 lg:px-64 pb-20 select-none"
             >
                 <a
                     href="https://time.is/Jakarta"
