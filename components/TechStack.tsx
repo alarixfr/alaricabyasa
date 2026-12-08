@@ -103,16 +103,16 @@ export default function TechStack() {
                 >
                     <div
                         key={selectedTech.name}
-                        className="animate-in fade-in slide-in-from-top duration-800 ease-out flex flex-col justify-center items-center text-center gap-4"
+                        className="animate-in fade-in slide-in-from-top duration-800 ease-out flex flex-col justify-center items-center text-center gap-2"
                     >
                         <p
-                            className="text-4xl font-semibold"
+                            className="text-xl lg:text-2xl font-semibold"
                         >
                             {selectedTech.name}
                         </p>
 
                         <p
-                            className="text-md font-medium"
+                            className="text-sm lg:text-md font-medium"
                         >
                             {selectedTech.description}
                         </p>
@@ -120,7 +120,7 @@ export default function TechStack() {
                 </div>
 
                 <div
-                    className="shrink-0 grid grid-cols-4 grid-rows-1 gap-4 w-full h-[150px] min-h-[150px] text-center border-4 border-gray/20 p-4"
+                    className="shrink-0 grid grid-cols-4 grid-rows-1 gap-2 w-full h-[150px] min-h-[150px] text-center border-4 border-gray/20 p-2"
                 >  
                     {techStack.map((tech, index) => (
                         <button
@@ -135,7 +135,7 @@ export default function TechStack() {
                             </span>
 
                             <p
-                                className="font-medium text-sm"
+                                className="font-medium text-xs lg:text-md"
                             >
                                 {tech.name}
                             </p>
